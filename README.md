@@ -1,5 +1,3 @@
-<div align="center">
-
 # hey, i'm pranav
 
 *building things that make life a little easier (and sometimes a lot smarter)*
@@ -14,7 +12,7 @@
 
 ### what i'm about
 
-I like building AI-powered tools that are actually useful — not just demos.  
+I like building AI-powered tools that are actually useful.  
 Currently deep in **AI/ML**, context-aware systems, and the art of prompting well.
 
 ---
@@ -24,7 +22,7 @@ Currently deep in **AI/ML**, context-aware systems, and the art of prompting wel
 | project | what it does | links |
 |---|---|---|
 | **Sage AI** | AI assistant browser extension — 220+ installs across Chrome & Firefox | [repo](https://github.com/kpsr01/sageAI) · [chrome](https://chromewebstore.google.com/detail/sage/ajncpmbafhagcebbfaioidddpphbffka?authuser=0&hl=en-GB) · [firefox](https://addons.mozilla.org/en-US/firefox/addon/sage-ai/) |
-| **PadhAI** | Turns any topic into a full AI-generated lecture | [repo](https://github.com/kpsr01/padhai) |
+| **Padhai** | Turns any topic into a full AI-generated lecture | [repo](https://github.com/kpsr01/padhai) |
 | **CollabNCode** | Real-time collaborative code editor, live in production | [repo](https://github.com/kpsr01/CollabNCode) · [live](https://collab-n-code.vercel.app/) |
 
 ---
@@ -41,9 +39,9 @@ AI/ML  ·  context-aware systems  ·  the science of prompting  ·  making life 
 
 <div align="center">
 
-![Pranav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kpsr01&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+[![GitHub Streak](https://streak-stats.demolab.com?user=kpsr01&theme=tokyonight&hide_border=true)](https://github.com/kpsr01)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kpsr01&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kpsr01&theme=tokyonight)
 
 </div>
 
